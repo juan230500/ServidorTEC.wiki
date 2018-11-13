@@ -1,0 +1,21 @@
+# Alvarado Villalobos Juan Pablo (32 horas)
+* Generar mapas aleatorios en servidor. (10 horas)
+* Mostrar mejor ruta inicial. (22 horas)
+
+# Rojas Chacón Sahid (32 horas)
+* Gestión de información de registro en servidor. (6 horas)
+* Seleccionar residencia del conductor W5. (8 horas)
+* Servidor con manejo de lógica de rutas y almacenamiento. (18 horas)
+
+# Sánchez Saborío Andrey (29 horas)
+* Aplicación mobile para conductor. (8 horas)
+* Aplicación mobile para estudiante. (8 horas)
+* Desplazamiento del conductor (tiempo restante). (5 horas)
+* Seleccionar lugar de residencia. (8 horas)
+
+# Solano Mora José Andrés (31 horas)
+* Activar opción carpooling. (8 horas)
+* Agregar amigos leyendo el código de barras W13. (7 horas)
+* Escanear código de barras. (5 horas)
+* Visualizar posición en la ruta siempre. (6 horas)
+* Visualizar posición en la ruta siempre W7 (5 horas)
