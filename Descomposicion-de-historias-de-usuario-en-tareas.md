@@ -14,4 +14,6 @@
 
 ***
 ### 3. Yo como estudiante quiero poder ingresar con Facebook para facilitar el proceso de registro.
-* 
+* Investigación de uso api de facebook.
+* Incorporación en la pantalla de inicio.
+* Enviar, recibir y almacenar json con información de registro y verificar confirmación.
