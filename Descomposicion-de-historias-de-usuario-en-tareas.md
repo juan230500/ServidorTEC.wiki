@@ -133,3 +133,44 @@
 * Enviar, recibir y almacenar json con la información y verificar confirmación.
 
 ***
+### 23. Yo como conductor me gustaría poder visualizar la calificación promedio de las personas que han viajado conmigo para darme una idea de su comportamiento.
+* Habalitar pantalla con las calificaciones de los pasajeros (actuales).
+* Consultar por su calificación.
+* Desplegar tabla con columna de pasajeros y calificaciones.
+
+***
+### 24. Yo como conductor me gustaría poder visualizar la calificación de mi lista de amigos para valorar sus conductas en viajes previos.
+* Habilitar pantalla con las calificaciones de los amigos.
+* Consultar por su calificación.
+* Desplegar tabla con columna de amigos y calificaciones.
+
+***
+### 25. Yo como estudiante quiero que el servidor maneje la lógica de las rutas y el almacenamiento para reducir la carga de las apps y manejar conductores y estudiantes en tiempo real.
+* Rest api con liberty.
+* Diseño para traducir datos de entrada y generar respuestas.
+* Páginas con entrada y salida para cada solicitud posible.
+* Hilo con cada viaje iniciado y sus datos.
+
+***
+### 26. Yo como estudiante quiero que un servidor me genere de forma aleatoria los mapas con al menos 30 lugares  y con distancias entre 1 y 10 segundos entre ellos en cada inicio de sistema para verificar su funcionamiento en mucho escenarios. 
+* Algoritmo para generar grafo pesado aleatorio.
+* Guardar matriz de adyacencia en xml.
+* Enviar, recibir y almacenar json con la información y verificar confirmación.
+
+***
+### 27. Yo como estudiante me gustaría que el servidor almacene el registro de los estudiantes para que esta información esté solo en la nube.
+* Recibir json con información de registro.
+* Almacenar en xml el nuevo usuario.
+
+***
+### 28. Yo como estudiante me gustaría poder consultar los 5 estudiantes con más viajes realizados para saber quienes tienen más participación.
+* Consultar después de cada viaje cantidad de viajes.
+* Modificar el xml con el top 5.
+* Enviar el json con el top 5 ante una solicitud.
+
+***
+### 29. Yo como estudiante me gustaría cerrar vías en tiempo real y recalcular rutas y tiempos para simular situaciones reales.
+* Programar cierre de ruta bajo ciertas condiciones.
+* Consultar hilos de viajes que pasan por esa ruta.
+* Recalcular las rutas.
+* Enviar información al conductor y los estudiantes del cambio.
