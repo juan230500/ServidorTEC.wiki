@@ -1,4 +1,4 @@
 Muchas veces se desperdician asientos en un auto que va hacia el mismo lugar que otros autos, o incluso muchas personas podrían estar realizando un viaje a pie y pasar a la par de algún chófer con la misma ruta, estando ambos dispuestos a compartir auto. También existe un segundo caso, que es cuando nos gustaría recoger amigos, pero habría que coordinar hablando y si se usa el GPS consistiría en ir de uno en uno probablemente en una ruta pésima. Para estos dos casos se desarrolla CarpoolingTEC, que resuelve estos dos problemas:
-1.Viaje con amigos, que consulta en el sistema los amigos disponibles y calcula una ruta optima para pasar por todos.
-2.Viaje sin desvios, que permite al conductor llevar a cualquiera en medio de su ruta.
+* Viaje con amigos, que consulta en el sistema los amigos disponibles y calcula una ruta optima para pasar por todos.
+* Viaje sin desvios, que permite al conductor llevar a cualquiera en medio de su ruta.
 También se resuelve el problema de saber la posición del conductor ya que esta se actualiza con el tiempo para coordinar fácilmente. Otro problema es no perder calidad en un servicio de auto compartido, y para esto se permite a los propios usuarios valorar de conductor a estudiante y viceversa, y poder consultar esta calificación para una mejorla. 
