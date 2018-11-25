@@ -14,7 +14,7 @@
 
 ***
 ### 3. Yo como estudiante quiero poder ingresar con Facebook para facilitar el proceso de registro.
-* Investigación de uso api de facebook.
+* Investigación de uso API de Facebook.
 * Incorporación en la pantalla de inicio.
 * Enviar, recibir y almacenar json con información de registro y verificar confirmación.
 
@@ -66,7 +66,7 @@
 
 ***
 ### 12. Yo como conductor quiero que la app me permita registrarme como nuevo chofer mediante mi perfil de Linkedln para que me sea más fácil.
-* Investigar como usar api likendIn.
+* Investigar como usar API de LinkedIn.
 * Incorporar en pantalla de registro.
 * Enviar, recibir y almacenar json con la información y verificar confirmación.
 
@@ -94,13 +94,13 @@
 * Enviar solicitud de mejor ruta (con preferencia de viaje).
 * Consultar por amigos o estudiantes en ruta.
 * Calcular mejor ruta en el servidor.
-* Enviar respuesta a todos los estudiantes a recojer.
+* Enviar respuesta a todos los estudiantes a recoger.
 * Dibujar mejor ruta en pantalla.
 
 ***
 ### 17. Yo como conductor me gustaría que mientras conduzco ver mi posición en la ruta para ubicarme mejor.
 * Que el servidor maneje el tiempo de viaje.
-* Con el tiempo de viaje devolver posicion por vértices.
+* Con el tiempo de viaje devolver posición por vértices.
 * Consultar json de la posición del conductor.
 * Dibujar en pantalla esta posición.
 * Calcular y mostrar estimado con la última posición.
@@ -112,12 +112,12 @@
 
 ***
 ### 19. Yo como conductor me gustaría escoger realizar un “viaje sin desvíos” osea que en mi ruta establecida solo pueda recoger a quienes estén de camino para ahorrarme tiempo.
-* Opcion para viaje sin desvíos.
+* Opción para viaje sin desvíos.
 * Enviar, recibir y almacenar json con la información y verificar confirmación.
 
 ***
 ### 20. Yo como conductor me gustaría escoger realizar un “viaje con amigos” osea elegir de mi lista de amigos a los que quiero llevar y que la app me actualice la ruta a la más corta para pasar por todos.
-* Opcion para viaje con amigos.
+* Opción para viaje con amigos.
 * Enviar, recibir y almacenar json con la información y verificar confirmación.
 
 ***
@@ -128,13 +128,13 @@
 ***
 ### 22. Yo como conductor me gustaría poder calificar a los estudiantes con quienes compartí el viaje al final del mismo con una puntuación de 1 a 5 para premiar buenos comportamientos.
 * Detectar final del viaje
-* Mostrar una pantalla de califiacion para cada pasajero.
-* Recibir califiacion del conductor.
+* Mostrar una pantalla de calificación para cada pasajero.
+* Recibir calificación del conductor.
 * Enviar, recibir y almacenar json con la información y verificar confirmación.
 
 ***
 ### 23. Yo como conductor me gustaría poder visualizar la calificación promedio de las personas que han viajado conmigo para darme una idea de su comportamiento.
-* Habalitar pantalla con las calificaciones de los pasajeros (actuales).
+* Habilitar pantalla con las calificaciones de los pasajeros (actuales).
 * Consultar por su calificación.
 * Desplegar tabla con columna de pasajeros y calificaciones.
 
@@ -146,7 +146,7 @@
 
 ***
 ### 25. Yo como estudiante quiero que el servidor maneje la lógica de las rutas y el almacenamiento para reducir la carga de las apps y manejar conductores y estudiantes en tiempo real.
-* Rest api con liberty.
+* Rest API con Liberty.
 * Diseño para traducir datos de entrada y generar respuestas.
 * Páginas con entrada y salida para cada solicitud posible.
 * Hilo con cada viaje iniciado y sus datos.
