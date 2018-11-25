@@ -1,4 +1,4 @@
-# Histrorias con sus respectivas tareas
+# Historias con sus respectivas tareas
 
 ***
 ### 1. Yo como estudiante quiero una app para estudiantes para poder utilizarla en cualquier lugar.
