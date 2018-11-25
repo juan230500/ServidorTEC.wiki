@@ -1,6 +1,12 @@
-* dd/mm/aa
-* 15/11/2018: Se estructura la apariencia inicial del StudentApp
-* 16/11/2018: Se dan los últimos detalles de los algoritmos de mejor ruta dentro del servidor, sin todavía aplicar una comunicación web. Además se realiza un prototipo de login tanto con  Facebook como con LinkendIn.
+* 14/11/2018: Se agregan las bibliotecas necesarias para implementar el login con LinkedIn.
+* 15/11/2018: Se estructura la apariencia inicial del StudentApp. Se crea una ventana que hace el login mediente un botón. Aún no se extrae información del usuario, solo se usa para verificar que use una cuenta de LinkedIn.
+* 16/11/2018: Se dan los últimos detalles de los algoritmos de mejor ruta dentro del servidor, sin todavía aplicar una comunicación web. Además se realiza un prototipo de login tanto con  Facebook como con LinkedIn. Se realizan algunos cambios en la estructura inicial.
 * 17/11/2018: Se realiza la investigación acerca del escaneo de códigos de barras en AndroidStudio. Se hace uso de la librería externa ZXing para la implementación del escaneo de códigos de barras en el StudentApp.
-* 19/11/2018: Se logra integrar una advetencia a la hora de utilizar el escaner del código de barras, esta pide permiso al usuario para hacer uso la cámara del telefono móvil.
-* 20/11/2018: Se trabaja para enviar mapas del servidor al driverapp para guardar una matriz de adyacencia y poder ver las conexiones de cada lugar. Ademas se disena un mapa estándar, ya que la idea es que lo que cambie en la matriz de adyancencia, osea las aristas. Se realiza una investigacion para enviar datos como la residencia al servidor por medio de bibliotecas especiales para rest api dentro de android.
+* 19/11/2018: Se logra integrar una advertencia a la hora de utilizar el escaner del código de barras, esta pide permiso al usuario para hacer uso la cámara del teléfono móvil.
+* 20/11/2018: Se trabaja para enviar mapas del servidor al DriverApp para guardar una matriz de adyacencia y poder ver las conexiones de cada lugar. Ademas se diseña un mapa estándar, ya que la idea es que lo que cambie en la matriz de adyancencia, osea las aristas. Se realiza una investigación para enviar datos como la residencia al servidor por medio de bibliotecas especiales para Rest API dentro de Android.
+* 21/11/2018: Se hace uso de ficheros para almacenar la información de los amigos agregados. Además se realizan validaciones de los datos que son escaneados. Se logran enviar los carnets amigos y el carnet registrado por el conductor. Se hace una actualización del fragment_mapa, de las imágenes a utilizar, de los colores, de la clase Mapa y del build.gradle.
+* 22/11/2018: Actualización del dibujo del mapa. Se integra el trabajo de ingresar con LinkedIn a la aplicación básica.
+* 23/11/2018:
+* 24/11/2018: Se envía la selección del usuario del tipo de viaje, ya sea con amigos o sin desvíos. Se crea la lista de amigos. Se crean ficheros según el método de viaje.
+* 25/11/2018: Se verifican los requisitos para poder realizar viajes. Se parsea el Json para Rutas. Se hace uso de ficheros para almacenar los carnets de los pasajeros. Se establece la visualización de la calificación del conductor. Se crea una interfaz con imágenes y botones para definir la cantidad de asientos disponibles. Se logra comunicar el servidor para consultar la ruta del viaje. Se logra comunicar la cantidad de asientos escogidos con el servidor. Se crea un botón para actualizar la calificación del conductor
+* 26/11/2018:
