@@ -1,1 +1,1 @@
-.
+Se determina que existen casos donde el usuario puede saltarse pasos de la verificación o salirse mientras se revisa el viaje, alterando las respuestas del servidor. Para solucionarlo se intenta que el registro sea obligatorio para ir a otras ventanas.
