@@ -5,4 +5,4 @@
 ![](https://imgur.com/K34OaGu.png)
 
 ## Final del StudentApp:
-![](https://imgur.com/a/N42Is34)
+![](https://i.imgur.com/RgHIrQl.png)
